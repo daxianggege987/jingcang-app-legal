@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>静藏 · 技术支持</title>
+  <style>
+    :root {
+      --bg: #f7f5f0;
+      --text: #2c2a26;
+      --muted: #5c5852;
+      --accent: #3d5a4a;
+      --line: #e0dbd2;
+      --card: #fffdf9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--text);
+      background: var(--bg);
+    }
+    .wrap {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin: 0 0 0.35rem;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+    .meta { color: var(--muted); font-size: 0.875rem; margin: 0; }
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin: 2rem 0 0.75rem;
+      color: var(--accent);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 1rem 1.15rem;
+      margin: 1rem 0;
+    }
+    ul { padding-left: 1.25rem; margin: 0.5rem 0; }
+    li { margin: 0.4rem 0; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    code {
+      font-size: 0.9em;
+      background: #eee9df;
+      padding: 0.1em 0.35em;
+      border-radius: 4px;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--line);
+      font-size: 0.8125rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>静藏 · 技术支持</h1>
+      <p class="meta">文档更新：2026 年 5 月 5 日</p>
+    </header>
+
+    <p>感谢您使用「静藏」。本页提供产品简介、系统要求、常见问题与反馈渠道说明。</p>
+
+    <h2>应用简介</h2>
+    <div class="card">
+      <p><strong>静藏</strong>是一款面向 iPhone / iPad 的经文阅读与修学辅助应用，支持浏览多部经文、阅读分页、抄写模式、心境推荐与本地阅读统计等能力。核心文本与统计数据默认保存在您的设备本地。</p>
+    </div>
+
+    <h2>系统要求</h2>
+    <ul>
+      <li><strong>操作系统</strong>：iOS / iPadOS 18 或更高版本（以 App Store 上架信息为准）。</li>
+      <li><strong>网络</strong>：阅读已内置文本时通常无需联网；若您使用系统分享、备份导出等功能，由所选应用决定是否需要网络。</li>
+    </ul>
+
+    <h2>常见问题</h2>
+
+    <p><strong>Q：阅读进度或统计不正确？</strong></p>
+    <ul>
+      <li>阅读时长统计仅统计在阅读页前台且达到一定阈值的片段；短暂切换后台可能导致分段计时。</li>
+      <li>更换字号或屏幕尺寸后分页可能重新计算，进度按「页」保存，请以当前分页为准。</li>
+    </ul>
+
+    <p><strong>Q：如何备份或换机迁移？</strong></p>
+    <ul>
+      <li>请在 App 内使用「本周小结与备份」中的<strong>导出备份文件</strong>，将生成的 JSON 妥善保存；在新设备安装应用后使用<strong>从文件恢复备份</strong>导入。</li>
+      <li>本 App 当前不提供云端账号同步，备份文件请自行保管。</li>
+    </ul>
+
+    <p><strong>Q：功课推荐的含义？</strong></p>
+    <ul>
+      <li>推荐结果由本地规则结合您勾选的心境标签生成，仅供修学参考，不构成医疗、心理咨询或宗教层面的指导。</li>
+    </ul>
+
+    <h2>隐私政策</h2>
+    <p>请参阅：<a href="./privacy.html">静藏 · 隐私政策</a></p>
+
+    <h2>联系我们 / 反馈问题</h2>
+    <div class="card">
+      <p>如您遇到崩溃、无法打开经文、备份无法导入等问题，欢迎通过 GitHub 仓库提交 Issue（建议附上设备型号、系统版本与复现步骤）：</p>
+      <p><a href="https://github.com/daxianggege987/jingcang-app-legal/issues">提交问题反馈（GitHub Issues）</a></p>
+      <p style="margin-bottom:0;color:var(--muted);font-size:0.875rem;">仓库仅用于托管本隐私政策与技术支持页面，不包含应用源代码。</p>
+    </div>
+
+    <footer>
+      <p>「静藏」相关内容以 App Store 展示与应用内说明为准。</p>
+    </footer>
+  </div>
+</body>
+</html>
